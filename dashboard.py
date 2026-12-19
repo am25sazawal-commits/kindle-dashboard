@@ -220,7 +220,7 @@ def get_aqi():
         "https://air-quality-api.open-meteo.com/v1/air-quality"
         f"?latitude={LAT}&longitude={LON}"
         "&hourly=" + ",".join(pollutants)
-        "&past_days=2&forecast_days=1"
+        + "&past_days=2&forecast_days=1"
         "&timezone=Asia%2FKolkata"
     )
 
